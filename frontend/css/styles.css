@@ -1,0 +1,123 @@
+:root {
+    --bs-primary: #6f42c1;
+    --app-bg: #f8f9fa;
+}
+
+body {
+    background: var(--app-bg);
+}
+
+/* Navbar */
+.navbar-brand {
+    letter-spacing: -0.5px;
+}
+
+.brand-icon {
+    width: 36px;
+    height: 36px;
+}
+
+/* Hero */
+.hero {
+    padding: 70px 0 45px;
+}
+
+.hero-title {
+    font-size: clamp(2.4rem, 6vw, 4.5rem);
+    font-weight: 800;
+    letter-spacing: -2px;
+}
+
+.hero-title span {
+    color: #6f42c1;
+}
+
+.hero-text {
+    max-width: 650px;
+}
+
+/* Module cards */
+.module-card {
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.module-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 .75rem 1.5rem rgba(0, 0, 0, .1) !important;
+}
+
+/* Module icon */
+.module-icon {
+    width: 44px;
+    height: 44px;
+}
+
+/* Selected path */
+.selected-path {
+    min-height: 350px;
+}
+
+.selected-module {
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.selected-module:hover {
+    transform: translateX(4px);
+}
+
+/* Empty state */
+.empty-icon {
+    width: 64px;
+    height: 64px;
+}
+
+/* Loading */
+.loading-state {
+    min-height: 350px;
+}
+
+/* Alerts */
+.alert-container {
+    position: fixed;
+    top: 75px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(550px, calc(100% - 30px));
+    z-index: 1055;
+}
+
+.custom-alert {
+    animation: alertIn .3s ease;
+}
+
+@keyframes alertIn {
+    from {
+        opacity: 0;
+        transform: translateY(-15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Status */
+.status-dot {
+    width: 8px;
+    height: 8px;
+}
+
+@media (max-width: 767px) {
+    .hero {
+        padding: 45px 0 30px;
+    }
+
+    .hero-title {
+        letter-spacing: -1px;
+    }
+
+    .selected-path {
+        min-height: 280px;
+    }
+}
